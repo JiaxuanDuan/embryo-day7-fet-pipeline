@@ -1,0 +1,26 @@
+paths:
+  data_csv: "data/embryo_dataset.csv"
+
+id_vars:
+  patient_id: "PatientID"
+
+exposure:
+  day_group: "DayEmbryo"        # values like: Day5, Day6, Day7
+
+covariates:
+  - "MaternalAgeAtCryo"
+  - "BMI"
+  - "Parity"
+  - "ClinicYear"
+  - "EndometriumType"
+  - "ProtocolType"
+
+outcomes:
+  live_birth: "LiveBirth"
+  clinical_pregnancy: "ClinicalPreg"
+  implantation: "Implantation"
+  miscarriage: "Miscarriage"
+
+options:
+  reference_day: "Day5"
+  table1_by: "DayEmbryo"

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the ASRM abstract and this code."
+title: "Day-7 Blastocyst Culture & Euploid FET — Lightweight R Pipeline"
+type: software
+authors:
+  - family-names: Duan
+    given-names: Jiaxuan
+repository-code: "https://github.com/yourname/embryo-day7-fet-pipeline"
+keywords: [R, glmer, lme4, embryo, euploid, FET, ASRM, fertility, reproducibility, pipeline]
+license: MIT
+preferred-citation:
+  type: article
+  title: "Culturing blastocysts to day 7 of development yields decreased odds of live birth following euploid frozen embryo transfer"
+  journal: "Fertility and Sterility (Abstracts Supplement)"
+  year: 2024
+  volume: "122"
+  issue: "4"
+  start: "E285"
+  end: "E285"
